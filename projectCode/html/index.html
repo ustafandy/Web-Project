@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Football Match Scheduler</title>
+</head>
+<body>
+    <h1>Football Match Scheduler</h1>
+    <form id="matchForm" action="/submit_preferences" method="POST">
+        <label for="league">League:</label>
+        <select id="league" name="league" required>
+            <option value="">-- Select a League --</option>
+            <option value="39">Premier League</option>
+            <option value="140">La Liga</option>
+            <option value="78">Bundesliga</option>
+            <option value="135">Serie A</option>
+            <option value="61">Ligue 1</option>
+        </select>
+
+        <label for="season">Season:</label>
+        <input type="number" id="season" name="season" min="2000" max="2022" required placeholder="e.g., 2022">
+
+        <button type="submit">Submit</button>
+    </form>
+</body>
+</html>
